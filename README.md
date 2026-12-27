@@ -1,76 +1,112 @@
-# 🚀 Fizzi - A 3D Interactive Soda Landing Page
+# ZESTORA
 
-Welcome to Fizzi - where web development meets refreshing innovation! This project showcases a stunning 3D-animated landing page for a fictional soda brand, demonstrating the powerful combination of modern web technologies and creative design.
+### A Refreshing Digital Experience
 
-![Fizzi Landing Page](/public/labels/01.png)
+Zestora is an immersive, interactive beverage brand website that combines modern web development, 3D visuals, creative storytelling, and smooth animations to deliver a premium digital experience.
 
-## ✨ Features
+Developed and customized by **Charan Teja — Halcan Studios**.
 
-- Immersive 3D product visualization using Three.js and React Three Fiber
-- Smooth scroll-based animations powered by GSAP
-- Dynamic content management through Prismic CMS
-- Fully responsive design with Tailwind CSS
-- Built with TypeScript for enhanced code reliability
-- Server-side rendering with Next.js 14
-- Optimized performance and SEO
+---
 
-## 🛠️ Tech Stack
+## Overview
 
-- **Frontend Framework:** Next.js 14
-- **3D Graphics:** Three.js with React Three Fiber
-- **Animation:** GSAP (GreenSock Animation Platform)
-- **CMS:** Prismic Headless CMS
-- **Styling:** Tailwind CSS
-- **Language:** TypeScript
-- **Deployment:** Vercel
+Zestora explores how modern web technologies can transform a conventional product website into an engaging, experience-driven digital storefront.
 
-## 🌟 Live Demo
+The project focuses on interactive product presentation, vibrant visual storytelling, fluid transitions, and responsive design.
 
-Experience Fizzi in action: [https://fizzicodex.vercel.app/](https://fizzicodex.vercel.app/)
+## Features
 
+- Immersive 3D product visualization
+- Interactive beverage and flavour showcases
+- Scroll-driven animations
+- Smooth page transitions
+- Dynamic tropical-inspired visuals
+- Responsive desktop and mobile layouts
+- Modern typography and visual hierarchy
+- Interactive product storytelling
+- Premium brand-focused UI/UX
 
-## 📝 Project Structure
+## Technology Stack
 
+| Technology | Purpose |
+|---|---|
+| Next.js | Application framework |
+| React | Component-based architecture |
+| TypeScript | Type-safe development |
+| Three.js | 3D visualization |
+| GSAP | Advanced animations |
+| Tailwind CSS | Responsive styling |
+| Node.js | Development environment |
+| Git & GitHub | Version control |
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/blazeblitx/zestora.git
+cd zestora
 ```
-fizzi/
-├── components/       # React components
-├── models/          # 3D models and assets
-├── pages/           # Next.js pages
-├── prismic/         # Prismic configuration
-├── public/          # Static assets
-├── styles/          # Global styles
-├── types/           # TypeScript types
-└── utils/           # Utility functions
+
+Install dependencies:
+
+```bash
+npm install
 ```
 
-## 🎨 Design Philosophy
+Start the development server:
 
-Fizzi combines the power of 3D web graphics with smooth animations to create an engaging product showcase. The design focuses on:
+```bash
+npm run dev
+```
 
-- Immersive user experience through interactive 3D elements
-- Smooth scroll-based animations that tell a story
-- Clean, modern UI that puts the product center stage
-- Optimal performance across all devices
+Open `http://localhost:3000` in your browser.
 
-## 🔧 Development Features
+## Production Build
 
-- **3D Model Integration:** Custom 3D soda bottle model with realistic materials and lighting
-- **Scroll Animations:** Synchronized animations triggered by scroll events
-- **CMS Integration:** Flexible content management through Prismic's intuitive interface
-- **Type Safety:** Full TypeScript implementation for robust code
-- **Responsive Design:** Seamless experience across all device sizes
-- **Performance Optimization:** Lazy loading, code splitting, and asset optimization
+```bash
+npm run build
+npm run start
+```
 
-## 📱 Responsive Design
+## Design Philosophy
 
-The site is fully responsive with carefully crafted breakpoints:
-- Mobile: 320px - 767px
-- Tablet: 768px - 1023px
-- Desktop: 1024px and above
+Zestora is built around five core principles:
 
-## 🙏 Acknowledgments
+- **Immersion** — engaging visitors through interactive visuals.
+- **Motion** — using animation to support product storytelling.
+- **Identity** — establishing a distinctive and memorable brand.
+- **Usability** — maintaining intuitive navigation and interaction.
+- **Responsiveness** — adapting the experience across screen sizes.
 
-Special thanks to:
-- The Three.js community for amazing 3D web graphics tools
-- Prismic team for their excellent CMS platform
-- Vercel for their superb hosting and deployment platform
+## About the Developer
+
+**G Charan Teja**
+
+Co-Founder, Halcan Tech Media Private Limited
+
+Computer Science & Engineering | Full-Stack Development | Creative Web Experiences
+
+- GitHub: [@blazeblitx](https://github.com/blazeblitx)
+- Email: charantejabusinnesopps@gmail.com
+- Location: Hyderabad, Telangana, India
+
+## About Halcan Studios
+
+Halcan Studios is a creative web development initiative focused on building distinctive digital experiences through modern engineering, interactive design, and brand storytelling.
+
+**Your Growth. Our Strategy.**
+
+## Credits & License
+
+Zestora is a customized derivative of the open-source [Fizzi project](https://github.com/asadcodex/Fizzi).
+
+Original project copyright and attribution are retained in accordance with the MIT License.
+
+See the [LICENSE](./LICENSE) file for details.
+
+---
+
+**ZESTORA — Refreshment, Reimagined.**
+
+Customized by Charan Teja | Halcan Studios
